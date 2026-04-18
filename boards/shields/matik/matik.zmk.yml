@@ -1,0 +1,7 @@
+file_format: "1"
+id: matik
+name: matik
+type: shield
+url: https://github.com/Coefeet/zmk-config-matik.git
+requires:
+  - pro_micro
